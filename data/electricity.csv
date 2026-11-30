@@ -1,52 +1,52 @@
 state_code,state,period,rate_cents_kwh,month_over_month_pct,year_over_year_pct,five_year_pct,live
-AL,Alabama,2026-08,16.33,-0.43,0.43,22.05,True
-AK,Alaska,2026-08,29.41,2.01,5.83,26.39,True
-AZ,Arizona,2026-08,15.05,-2.15,-0.27,19.63,True
-AR,Arkansas,2026-08,14.37,0.28,7.8,23.88,True
-CA,California,2026-08,29.75,-11.48,-3.78,27.19,True
-CO,Colorado,2026-08,17.17,1.0,5.92,27.19,True
-CT,Connecticut,2026-08,24.51,1.45,-18.76,17.84,True
-DE,Delaware,2026-08,18.7,1.19,10.98,54.04,True
-DC,District of Columbia,2026-08,25.98,3.05,12.08,98.62,True
-FL,Florida,2026-08,14.99,-0.27,-2.22,26.6,True
-GA,Georgia,2026-08,15.9,-2.27,2.25,20.18,True
-HI,Hawaii,2026-08,47.18,-1.71,22.45,41.43,True
-ID,Idaho,2026-08,13.37,-2.62,10.68,24.84,True
-IL,Illinois,2026-08,19.32,0.52,7.15,50.35,True
-IN,Indiana,2026-08,17.02,1.73,5.0,27.59,True
-IA,Iowa,2026-08,17.06,6.69,10.21,17.01,True
-KS,Kansas,2026-08,15.47,1.31,5.6,18.09,True
-KY,Kentucky,2026-08,13.8,-0.07,5.34,18.66,True
-LA,Louisiana,2026-08,12.87,1.18,2.55,12.4,True
-ME,Maine,2026-08,32.11,-0.93,14.11,87.45,True
-MD,Maryland,2026-08,21.4,-0.05,7.59,66.02,True
-MA,Massachusetts,2026-08,30.48,-0.03,-0.23,37.36,True
-MI,Michigan,2026-08,22.99,-0.26,10.9,28.65,True
-MN,Minnesota,2026-08,17.2,-1.43,1.84,22.77,True
-MS,Mississippi,2026-08,14.43,-0.76,6.02,25.92,True
-MO,Missouri,2026-08,16.02,-0.44,4.57,21.73,True
-MT,Montana,2026-08,15.57,3.87,8.96,34.11,True
-NE,Nebraska,2026-08,13.54,-1.74,5.78,17.23,True
-NV,Nevada,2026-08,12.72,-0.39,1.44,15.85,True
-NH,New Hampshire,2026-08,27.64,3.91,13.09,41.16,True
-NJ,New Jersey,2026-08,24.61,-2.3,-0.36,46.93,True
-NM,New Mexico,2026-08,16.51,2.61,3.32,14.49,True
-NY,New York,2026-08,28.65,-4.15,7.55,43.47,True
-NC,North Carolina,2026-08,14.95,-1.39,2.47,31.95,True
-ND,North Dakota,2026-08,13.31,-0.75,2.62,11.01,True
-OH,Ohio,2026-08,19.38,-0.36,10.43,48.73,True
-OK,Oklahoma,2026-08,14.82,3.28,2.77,30.34,True
-OR,Oregon,2026-08,15.92,-0.31,0.44,37.6,True
-PA,Pennsylvania,2026-08,21.77,0.28,9.23,57.07,True
-RI,Rhode Island,2026-08,28.18,-0.39,6.22,38.48,True
-SC,South Carolina,2026-08,15.76,1.87,3.96,22.84,True
-SD,South Dakota,2026-08,15.15,-1.43,8.99,18.36,True
-TN,Tennessee,2026-08,13.42,-2.12,2.52,20.47,True
-TX,Texas,2026-08,15.91,0.19,3.31,33.25,True
-UT,Utah,2026-08,13.31,1.45,-2.28,21.66,True
-VT,Vermont,2026-08,23.84,0.38,7.87,24.82,True
-VA,Virginia,2026-08,17.64,0.51,11.29,38.79,True
-WA,Washington,2026-08,14.63,-0.54,7.18,42.18,True
-WV,West Virginia,2026-08,16.31,3.36,4.42,33.58,True
-WI,Wisconsin,2026-08,19.41,1.84,5.26,34.42,True
-WY,Wyoming,2026-08,14.43,0.49,0.7,24.29,True
+AL,Alabama,2026-09,16.64,1.9,1.46,23.44,True
+AK,Alaska,2026-09,28.0,-4.79,2.87,20.79,True
+AZ,Arizona,2026-09,14.92,-0.86,-2.23,17.11,True
+AR,Arkansas,2026-09,14.54,1.18,5.21,23.22,True
+CA,California,2026-09,30.86,3.73,-3.23,31.38,True
+CO,Colorado,2026-09,17.88,4.14,8.43,29.38,True
+CT,Connecticut,2026-09,27.09,10.53,-10.92,20.56,True
+DE,Delaware,2026-09,18.89,1.02,4.13,43.0,True
+DC,District of Columbia,2026-09,25.82,-0.62,9.22,98.31,True
+FL,Florida,2026-09,14.74,-1.67,-6.53,19.45,True
+GA,Georgia,2026-09,16.27,2.33,6.48,26.42,True
+HI,Hawaii,2026-09,48.31,2.4,22.21,39.75,True
+ID,Idaho,2026-09,14.39,7.63,15.12,38.37,True
+IL,Illinois,2026-09,19.14,-0.93,0.68,47.0,True
+IN,Indiana,2026-09,17.05,0.18,0.35,25.74,True
+IA,Iowa,2026-09,14.99,-12.13,2.18,8.23,True
+KS,Kansas,2026-09,15.83,2.33,5.11,22.62,True
+KY,Kentucky,2026-09,13.54,-1.88,1.04,14.94,True
+LA,Louisiana,2026-09,13.33,3.57,8.11,14.03,True
+ME,Maine,2026-09,31.29,-2.55,12.23,74.03,True
+MD,Maryland,2026-09,21.54,0.65,2.09,62.2,True
+MA,Massachusetts,2026-09,30.97,1.61,2.18,32.12,True
+MI,Michigan,2026-09,23.17,0.78,9.19,31.35,True
+MN,Minnesota,2026-09,17.37,0.99,1.76,21.47,True
+MS,Mississippi,2026-09,14.47,0.28,3.65,26.49,True
+MO,Missouri,2026-09,16.01,-0.06,2.5,22.59,True
+MT,Montana,2026-09,15.69,0.77,7.17,32.74,True
+NE,Nebraska,2026-09,13.87,2.44,3.05,18.65,True
+NV,Nevada,2026-09,13.25,4.17,-0.23,18.2,True
+NH,New Hampshire,2026-09,29.17,5.54,5.16,41.19,True
+NJ,New Jersey,2026-09,24.64,0.12,5.66,51.26,True
+NM,New Mexico,2026-09,16.96,2.73,4.31,16.72,True
+NY,New York,2026-09,28.42,-0.8,4.18,38.63,True
+NC,North Carolina,2026-09,15.41,3.08,2.19,30.26,True
+ND,North Dakota,2026-09,14.29,7.36,4.69,11.38,True
+OH,Ohio,2026-09,19.09,-1.5,8.9,45.28,True
+OK,Oklahoma,2026-09,15.22,2.7,2.22,26.52,True
+OR,Oregon,2026-09,15.73,-1.19,-1.93,34.33,True
+PA,Pennsylvania,2026-09,22.2,1.98,8.66,57.89,True
+RI,Rhode Island,2026-09,29.93,6.21,5.65,28.18,True
+SC,South Carolina,2026-09,16.5,4.7,6.38,23.13,True
+SD,South Dakota,2026-09,16.31,7.66,11.1,24.12,True
+TN,Tennessee,2026-09,13.29,-0.97,-0.08,19.09,True
+TX,Texas,2026-09,15.91,0.0,0.89,29.77,True
+UT,Utah,2026-09,13.41,0.75,-4.42,23.03,True
+VT,Vermont,2026-09,24.83,4.15,4.37,27.07,True
+VA,Virginia,2026-09,17.74,0.57,6.8,43.88,True
+WA,Washington,2026-09,15.0,2.53,8.7,44.09,True
+WV,West Virginia,2026-09,16.23,-0.49,0.74,27.8,True
+WI,Wisconsin,2026-09,19.42,0.05,4.24,29.55,True
+WY,Wyoming,2026-09,14.96,3.67,-0.07,24.56,True
